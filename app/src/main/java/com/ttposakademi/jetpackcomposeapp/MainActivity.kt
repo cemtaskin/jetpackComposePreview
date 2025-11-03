@@ -51,7 +51,9 @@ import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.withStyle
+import androidx.compose.ui.tooling.preview.Devices
 import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.tooling.preview.PreviewDynamicColors
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil.compose.AsyncImagePainter
@@ -123,6 +125,13 @@ fun Compact(nameSurname: String,email: String,gender: String){
     UserInfo(nameSurname = nameSurname, email = email, gender = gender)
 }
 
+@PreviewDynamicColors
+@Preview(showBackground = true, device = Devices.DESKTOP)
+@Composable
+fun MediumPreview(){
+    Medium(nameSurname = "Ali Duru", email = "aliduru@trakya.edu.tr", gender = "Male")
+}
+
 @Composable
 fun UserInfo (nameSurname:String,email:String,gender:String){
     Column {
@@ -143,6 +152,8 @@ fun UserInfo (nameSurname:String,email:String,gender:String){
 fun userLabelPreview (){
     UserLabel(nameSurname = "Ali Duru")
 }
+
+
 
 @Composable
 fun UserLabel (nameSurname : String){
